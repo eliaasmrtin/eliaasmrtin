@@ -46,6 +46,7 @@ Combino **desarrollo web**, **automatización de procesos** e **inteligencia art
 ### Contacto
 
 - 💼 **Portafolio personal:** [eliaasmrtin.github.io](https://eliaasmrtin.github.io)
+- 🔗 **LinkedIn:** [linkedin.com/in/elias-martin-kabbabe](https://www.linkedin.com/in/elias-martin-kabbabe)
 - 🌐 **Web (Tu Aliado Digital):** [eliaasmrtin.github.io/tualiadodigital](https://eliaasmrtin.github.io/tualiadodigital/)
 - 📧 **Email:** [martinkabbabeelias@gmail.com](mailto:martinkabbabeelias@gmail.com)
 - 📩 **Email (Tu Aliado Digital):** [info@tualiadodigital.tech](mailto:info@tualiadodigital.tech)
