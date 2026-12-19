@@ -1,6 +1,6 @@
 # Hola, soy Elías Martín Kabbabe 👋
 
-**Desarrollador Web & Automatización | Fundador de [Tu Aliado Digital](https://eliaasmrtin.github.io/tualiadodigital/)**
+**Desarrollador Web & Automatización | Fundador de [Tu Aliado Digital](https://eliasmartin.me/tualiadodigital/)**
 
 📍 Soria, España · Disponible para proyectos freelance, desarrollo de producto y oportunidades en tecnología.
 
@@ -36,11 +36,11 @@ Combino **desarrollo web**, **automatización de procesos** e **inteligencia art
 | Proyecto | Descripción | Enlace |
 | :--- | :--- | :--- |
 | **Criptografía RSA en IoT (BIE · UVa)** | Investigación aplicada junto a la EIFAB (Univ. de Valladolid): análisis de escalabilidad (1024–4096 bits), rendimiento y auditoría de ataques (Sniffing, MitM, DoS) en Raspberry Pi 5, LoRa ESP32-S3 y Python. | En curso (PIIECYL 2026–27) |
-| **Tu Aliado Digital** | Web comercial orientada a pequeñas empresas y autónomos (SEO técnico, WebP, conversión). | [Ver web](https://eliaasmrtin.github.io/tualiadodigital/) · [Repo](https://github.com/eliaasmrtin/tualiadodigital) |
+| **Tu Aliado Digital** | Web comercial orientada a pequeñas empresas y autónomos (SEO técnico, WebP, conversión). | [Ver web](https://eliasmartin.me/tualiadodigital/) · [Repo](https://github.com/eliaasmrtin/tualiadodigital) |
 | **Bot Cazachollos con IA (flipping_bot)** | Sistema en Python sobre Linux que monitoriza ofertas (IMAP, RSS y APIs), filtra oportunidades con Gemini API (SQLite) y envía alertas a Telegram. | [Repo](https://github.com/eliaasmrtin/flipping_bot) |
 | **Café Bar Rivoli** | Web responsive para hostelería local en Soria con carta visual y SEO local. | [Ver web](https://eliasmartin.me/bar-rivoli-def/) · [Repo](https://github.com/eliaasmrtin/bar-rivoli-def) |
-| **Radar B2B Autónomo** | Sistema de prospección y automatización B2B. | [Repo](https://github.com/eliaasmrtin/radar-b2b-autonomo) |
-| **Personal OS** | Sistema personal de organización y flujos de productividad. | [Repo](https://github.com/eliaasmrtin/personal-OS) |
+| **Radar B2B Autónomo** | Sistema de prospección y automatización B2B. | Repositorio privado |
+| **Personal OS** | Workspace PWA full-stack (Next.js 16, TypeScript, Supabase): apuntes LaTeX/PDF, flashcards FSRS-5, agente IA y sync con Google. | [Repo](https://github.com/eliaasmrtin/personal-OS) |
 
 ---
 
@@ -48,5 +48,5 @@ Combino **desarrollo web**, **automatización de procesos** e **inteligencia art
 
 - 💼 **Portafolio personal:** [https://eliasmartin.me/](https://eliasmartin.me/)
 - 🔗 **LinkedIn:** [linkedin.com/in/elias-martin-kabbabe](https://www.linkedin.com/in/elias-martin-kabbabe)
-- 🌐 **Web (Tu Aliado Digital):** [eliaasmrtin.github.io/tualiadodigital](https://eliaasmrtin.github.io/tualiadodigital/)
+- 🌐 **Web (Tu Aliado Digital):** [eliasmartin.me/tualiadodigital](https://eliasmartin.me/tualiadodigital/)
 - 📧 **Email:** [hola@eliasmartin.me](mailto:hola@eliasmartin.me)
