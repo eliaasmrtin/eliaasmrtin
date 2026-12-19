@@ -1,6 +1,6 @@
 # Hola, soy Elías Martín Kabbabe 👋
 
-**Desarrollador Web & Automatización | Fundador de [Tu Aliado Digital](https://eliasmartin.me/tualiadodigital/)**
+**Desarrollador Web & Automatización | Fundador de [Kabbabe Studio](https://eliasmartin.me/kabbabe-studio/)**
 
 📍 Soria, España · Disponible para proyectos freelance, desarrollo de producto y oportunidades en tecnología.
 
@@ -36,7 +36,7 @@ Combino **desarrollo web**, **automatización de procesos** e **inteligencia art
 | Proyecto | Descripción | Enlace |
 | :--- | :--- | :--- |
 | **Criptografía RSA en IoT (BIE · UVa)** | Investigación aplicada junto a la EIFAB (Univ. de Valladolid): análisis de escalabilidad (1024–4096 bits), rendimiento y auditoría de ataques (Sniffing, MitM, DoS) en Raspberry Pi 5, LoRa ESP32-S3 y Python. | En curso (PIIECYL 2026–27) |
-| **Tu Aliado Digital** | Web comercial orientada a pequeñas empresas y autónomos (SEO técnico, WebP, conversión). | [Ver web](https://eliasmartin.me/tualiadodigital/) · [Repo](https://github.com/eliaasmrtin/tualiadodigital) |
+| **Kabbabe Studio** | Web comercial orientada a pequeñas empresas y autónomos (SEO técnico, WebP, conversión). | [Ver web](https://eliasmartin.me/kabbabe-studio/) · [Repo](https://github.com/eliaasmrtin/kabbabe-studio) |
 | **Bot Cazachollos con IA (flipping_bot)** | Sistema en Python sobre Linux que monitoriza ofertas (IMAP, RSS y APIs), filtra oportunidades con Gemini API (SQLite) y envía alertas a Telegram. | [Repo](https://github.com/eliaasmrtin/flipping_bot) |
 | **Café Bar Rivoli** | Web responsive para hostelería local en Soria con carta visual y SEO local. | [Ver web](https://eliasmartin.me/bar-rivoli-def/) · [Repo](https://github.com/eliaasmrtin/bar-rivoli-def) |
 | **Radar B2B Autónomo** | Sistema de prospección y automatización B2B. | Repositorio privado |
@@ -48,5 +48,5 @@ Combino **desarrollo web**, **automatización de procesos** e **inteligencia art
 
 - 💼 **Portafolio personal:** [https://eliasmartin.me/](https://eliasmartin.me/)
 - 🔗 **LinkedIn:** [linkedin.com/in/elias-martin-kabbabe](https://www.linkedin.com/in/elias-martin-kabbabe)
-- 🌐 **Web (Tu Aliado Digital):** [eliasmartin.me/tualiadodigital](https://eliasmartin.me/tualiadodigital/)
+- 🌐 **Web (Kabbabe Studio):** [eliasmartin.me/kabbabe-studio](https://eliasmartin.me/kabbabe-studio/)
 - 📧 **Email:** [hola@eliasmartin.me](mailto:hola@eliasmartin.me)
