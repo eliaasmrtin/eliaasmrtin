@@ -37,6 +37,7 @@ Combino **desarrollo web**, **automatización de procesos** e **inteligencia art
 | :--- | :--- | :--- |
 | **Criptografía RSA en IoT (BIE · UVa)** | Investigación aplicada junto a la EIFAB (Univ. de Valladolid): análisis de escalabilidad (1024–4096 bits), rendimiento y auditoría de ataques (Sniffing, MitM, DoS) en Raspberry Pi 5, LoRa ESP32-S3 y Python. | En curso (PIIECYL 2026–27) |
 | **Tu Aliado Digital** | Web comercial orientada a pequeñas empresas y autónomos (SEO técnico, WebP, conversión). | [Ver web](https://eliaasmrtin.github.io/tualiadodigital/) · [Repo](https://github.com/eliaasmrtin/tualiadodigital) |
+| **Bot Cazachollos con IA (flipping_bot)** | Sistema en Python sobre Linux que monitoriza ofertas (IMAP, RSS y APIs), filtra oportunidades con Gemini API (SQLite) y envía alertas a Telegram. | [Repo](https://github.com/eliaasmrtin/flipping_bot) |
 | **Café Bar Rivoli** | Web responsive para hostelería local en Soria con carta visual y SEO local. | [Ver web](https://tualiadodigital.github.io/bar-rivoli-def/) · [Repo](https://github.com/eliaasmrtin/bar-rivoli-def) |
 | **Radar B2B Autónomo** | Sistema de prospección y automatización B2B. | [Repo](https://github.com/eliaasmrtin/radar-b2b-autonomo) |
 | **Personal OS** | Sistema personal de organización y flujos de productividad. | [Repo](https://github.com/eliaasmrtin/personal-OS) |
@@ -45,10 +46,7 @@ Combino **desarrollo web**, **automatización de procesos** e **inteligencia art
 
 ### Contacto
 
-- 💼 **Portafolio personal:** [eliaasmrtin.github.io](https://eliaasmrtin.github.io)
+- 💼 **Portafolio personal:** [https://eliasmartin.me/](https://eliasmartin.me/)
 - 🔗 **LinkedIn:** [linkedin.com/in/elias-martin-kabbabe](https://www.linkedin.com/in/elias-martin-kabbabe)
 - 🌐 **Web (Tu Aliado Digital):** [eliaasmrtin.github.io/tualiadodigital](https://eliaasmrtin.github.io/tualiadodigital/)
 - 📧 **Email:** [hola@eliasmartin.me](mailto:hola@eliasmartin.me)
-- 📩 **Email (Tu Aliado Digital):** [info@tualiadodigital.tech](mailto:info@tualiadodigital.tech)
-- 💬 **WhatsApp:** [+34 623 281 393](https://wa.me/34623281393)
-- 📸 **Instagram:** [@digi.aliado](https://www.instagram.com/digi.aliado/)
